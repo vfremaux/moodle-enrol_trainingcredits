@@ -26,12 +26,13 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$plugin->version  = 2020010700;   // This module's version.
+$plugin->version  = 2025011400;   // This module's version.
 $plugin->requires = 2022111800;   // Requires this Moodle version.
 $plugin->component = 'enrol_trainingcredits';
-$plugin->maturity = MATURITY_RC;
-$plugin->release = '4.1.0 (Build 2020010700)';
+$plugin->supported = [401, 405];
+$plugin->maturity = MATURITY_STABLE;
+$plugin->release = '4.5.0 (Build 2025011400)';
 
 // Non moodle attributes.
-$plugin->codeincrement = '4.1.0000';
+$plugin->codeincrement = '4.5.0000';
 $plugin->privacy = 'public';
