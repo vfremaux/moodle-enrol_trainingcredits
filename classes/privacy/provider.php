@@ -16,13 +16,15 @@
 
 namespace enrol_trainingcredits\privacy;
 
+// Abusive PSR12 rule : adds useless spaces in string concatenation.
+// phpcs:disable PSR12.Operators.OperatorSpacing.NoSpaceBefore
+// phpcs:disable PSR12.Operators.OperatorSpacing.NoSpaceAfter
+
 use \core_privacy\local\metadata\collection;
 use \core_privacy\local\request\contextlist;
 use \core_privacy\local\request\approved_contextlist;
 use \core_privacy\local\request\userlist;
 use \core_privacy\local\request\approved_userlist;
-
-defined('MOODLE_INTERNAL') || die();
 
 class provider implements
         // This plugin stores user data.

@@ -23,6 +23,11 @@
  */
 
 defined('MOODLE_INTERNAL') || die();
+
+// Abusive PSR12 rule : adds useless spaces in string concatenation.
+// phpcs:disable PSR12.Operators.OperatorSpacing.NoSpaceBefore
+// phpcs:disable PSR12.Operators.OperatorSpacing.NoSpaceAfter
+
 require_once($CFG->dirroot.'/enrol/manual/lib.php');
 
 class enrol_trainingcredits_plugin extends enrol_manual_plugin {
